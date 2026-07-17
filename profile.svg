@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1207" height="745" viewBox="0 0 1207 745" font-family="ui-monospace,'SF Mono','Cascadia Code','JetBrains Mono',Menlo,Consolas,monospace" font-size="15">
+<rect x="1" y="1" width="1205" height="743" rx="11" fill="#1a1b26" stroke="#2c3050" stroke-width="1.5"/>
+<path d="M1,12 A11,11 0 0 1 12,1 H1195 A11,11 0 0 1 1206,12 V38 H1 Z" fill="#16161e"/>
+<circle cx="22" cy="20.0" r="6" fill="#ff5f57"/>
+<circle cx="42" cy="20.0" r="6" fill="#febc2e"/>
+<circle cx="62" cy="20.0" r="6" fill="#28c840"/>
+<text x="604" y="24" fill="#565f89" text-anchor="middle" font-size="13">andrew@park — -zsh</text>
+<text x="26.0" y="83.8" fill="#cdd6f4" textLength="297.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        ..  ........ .. .: .   ..</text>
+<text x="26.0" y="103.6" fill="#cdd6f4" textLength="288.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       .... ... .......... .....</text>
+<text x="26.0" y="123.4" fill="#cdd6f4" textLength="315.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     .....:...... .... .:..........</text>
+<text x="26.0" y="143.2" fill="#cdd6f4" textLength="333.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .....:::..............   ........</text>
+<text x="26.0" y="163.0" fill="#cdd6f4" textLength="351.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">   .....::-. ....::...::::::::.........</text>
+<text x="26.0" y="182.8" fill="#cdd6f4" textLength="360.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  .....:..::-===+*##**#%%##*++=--:......</text>
+<text x="26.0" y="202.6" fill="#cdd6f4" textLength="378.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  .....-:-*##*#*##%@@@@@@@%#****++=-:.....</text>
+<text x="26.0" y="222.4" fill="#cdd6f4" textLength="378.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> .....:+#@@@%%%#%@@%##%@@@@@%##***+++=:...</text>
+<text x="26.0" y="242.2" fill="#cdd6f4" textLength="378.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ....=*%@@@@@@%%@@%*=--+%@@@@@@%%%%%%#+: .</text>
+<text x="26.0" y="262.0" fill="#cdd6f4" textLength="378.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">....=*%%@@@@@@%#@@#+---=+#@@@@@@@@@@@%#+..</text>
+<text x="26.0" y="281.8" fill="#cdd6f4" textLength="432.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">..:-*#%@@@@@@@@@@%#+=--=++#%@@@@@@@@@@%#-..  ...</text>
+<text x="26.0" y="301.6" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">..:+#%@@@@@@@@@@%#+-::---==*#%@@@@@@@@@*=..  ....</text>
+<text x="26.0" y="321.4" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:.=#%@@@@@@@@@@@@%#*+====+#%%@@@@@@@@%*+.    ...</text>
+<text x="26.0" y="341.2" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:..#@@@@@@@@@@@@@@@@%###%%@@@@@@@@@@@#*+....  ..</text>
+<text x="26.0" y="361.0" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.: :+@@@@@@@@@@@@@@@@@@#%@@@@@@@@@@@@@%*+..... ...</text>
+<text x="26.0" y="380.8" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::-=+*%@@@@@@@@@@@@@@@#-+%@@@@@@@@%%@@**-..  . ...</text>
+<text x="26.0" y="400.6" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">=-=++*#@@%%@@%%@@@@%@@*:=#%%@@@@@%**#*-..    . ...</text>
+<text x="26.0" y="420.4" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:=+++*##%###%%@@%%@@@*-..=#%%%%@%%#+.+-.    ......</text>
+<text x="26.0" y="440.2" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::=***-=%##**#*###%*----=--+####**+::- ..   . ....</text>
+<text x="26.0" y="460.0" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:--+**++%####*******%%###%#+******+-=...     . ...</text>
+<text x="26.0" y="479.8" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::--+*+*+*###**++=+########*=+++++--: .      . :..</text>
+<text x="26.0" y="499.6" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::---+**+*###***+***##**#*++++++==-. .       . ...</text>
+<text x="26.0" y="519.4" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::----+#**###****#%%%###**###*+===: .        . ...</text>
+<text x="26.0" y="539.2" fill="#cdd6f4" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::-----+***####*****###%##****+=+: .         . ...</text>
+<text x="26.0" y="559.0" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::------+#+:*%##****+****++*++=+: .          . ..</text>
+<text x="26.0" y="578.8" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::---=---== *@%%##*****++++++**=...          . ..</text>
+<text x="26.0" y="598.6" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-:--===---=+#%%%%@%%%#######%#+-. .            ..</text>
+<text x="26.0" y="618.4" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-:--===----*####%%%%%%%%%#%##*+=:         ..   ..</text>
+<text x="26.0" y="638.2" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:::-======+################**++=-..    .....   ..</text>
+<text x="26.0" y="658.0" fill="#cdd6f4" textLength="441.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:::-====+**##***##########**++++=-...   ..     ..</text>
+<text x="26.0" y="677.8" fill="#cdd6f4" textLength="432.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:.--::-=+****###########**++=--:.::....       .</text>
+<text x="26.0" y="697.6" fill="#cdd6f4" textLength="432.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">......::::--====++++++==--::.................  .</text>
+<text x="504.0" y="83.8" fill="#9ece6a" font-weight="700" textLength="54.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">andrew</text>
+<text x="558.0" y="83.8" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@</text>
+<text x="567.0" y="83.8" fill="#7aa2f7" font-weight="700" textLength="36.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">park</text>
+<text x="612.0" y="83.8" fill="#3b4261" textLength="567.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">───────────────────────────────────────────────────────────────</text>
+<text x="513.0" y="103.6" fill="#7aa2f7" textLength="18.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OS</text>
+<text x="531.0" y="103.6" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="549.0" y="103.6" fill="#3b4261" textLength="459.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">...................................................</text>
+<text x="1017.0" y="103.6" fill="#c0caf5" textLength="162.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">macOS Tahoe 26.5.1</text>
+<text x="513.0" y="123.4" fill="#7aa2f7" textLength="54.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Uptime</text>
+<text x="567.0" y="123.4" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="585.0" y="123.4" fill="#3b4261" textLength="351.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.......................................</text>
+<text x="945.0" y="123.4" fill="#c0caf5" textLength="234.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">20 years, 1 month, 25 days</text>
+<text x="513.0" y="143.2" fill="#7aa2f7" textLength="27.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">IDE</text>
+<text x="540.0" y="143.2" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="558.0" y="143.2" fill="#3b4261" textLength="504.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">........................................................</text>
+<text x="1071.0" y="143.2" fill="#c0caf5" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">VSCode 1.129</text>
+<text x="513.0" y="182.8" fill="#7aa2f7" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Languages</text>
+<text x="594.0" y="182.8" fill="#bb9af7" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.Programming</text>
+<text x="702.0" y="182.8" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="720.0" y="182.8" fill="#3b4261" textLength="234.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">..........................</text>
+<text x="963.0" y="182.8" fill="#c0caf5" textLength="216.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Python, C++, Julia, Java</text>
+<text x="513.0" y="202.6" fill="#7aa2f7" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Languages</text>
+<text x="594.0" y="202.6" fill="#bb9af7" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.Computer</text>
+<text x="675.0" y="202.6" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="693.0" y="202.6" fill="#3b4261" textLength="279.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">...............................</text>
+<text x="981.0" y="202.6" fill="#c0caf5" textLength="198.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">HTML, CSS, JSON, LaTeX</text>
+<text x="513.0" y="222.4" fill="#7aa2f7" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Languages</text>
+<text x="594.0" y="222.4" fill="#bb9af7" textLength="45.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.Real</text>
+<text x="639.0" y="222.4" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="657.0" y="222.4" fill="#3b4261" textLength="306.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">..................................</text>
+<text x="972.0" y="222.4" fill="#c0caf5" textLength="207.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">English, French, Korean</text>
+<text x="513.0" y="262.0" fill="#7aa2f7" textLength="63.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Hobbies</text>
+<text x="576.0" y="262.0" fill="#bb9af7" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.Software</text>
+<text x="657.0" y="262.0" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="675.0" y="262.0" fill="#3b4261" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
+<text x="693.0" y="262.0" fill="#c0caf5" textLength="486.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Quant modeling, Sports analytics, Election forecasting</text>
+<text x="504.0" y="301.6" fill="#e0af68" font-weight="700" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Contact </text>
+<text x="585.0" y="301.6" fill="#3b4261" textLength="594.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">──────────────────────────────────────────────────────────────────</text>
+<text x="513.0" y="321.4" fill="#7aa2f7" textLength="45.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Email</text>
+<text x="558.0" y="321.4" fill="#bb9af7" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.Personal</text>
+<text x="639.0" y="321.4" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="657.0" y="321.4" fill="#3b4261" textLength="306.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">..................................</text>
+<text x="972.0" y="321.4" fill="#7dcfff" textLength="207.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">andrewjparkus@gmail.com</text>
+<text x="513.0" y="341.2" fill="#7aa2f7" textLength="45.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Email</text>
+<text x="558.0" y="341.2" fill="#bb9af7" textLength="63.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.School</text>
+<text x="621.0" y="341.2" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="639.0" y="341.2" fill="#3b4261" textLength="333.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.....................................</text>
+<text x="981.0" y="341.2" fill="#7dcfff" textLength="198.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">andrewpark.us@duke.edu</text>
+<text x="513.0" y="361.0" fill="#7aa2f7" textLength="72.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LinkedIn</text>
+<text x="585.0" y="361.0" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="603.0" y="361.0" fill="#3b4261" textLength="459.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">...................................................</text>
+<text x="1071.0" y="361.0" fill="#7dcfff" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">andrewparkus</text>
+<text x="513.0" y="380.8" fill="#7aa2f7" textLength="63.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Discord</text>
+<text x="576.0" y="380.8" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="594.0" y="380.8" fill="#3b4261" textLength="522.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">..........................................................</text>
+<text x="1125.0" y="380.8" fill="#7dcfff" textLength="54.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">chron1</text>
+<text x="513.0" y="400.6" fill="#7aa2f7" textLength="63.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Twitter</text>
+<text x="576.0" y="400.6" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="594.0" y="400.6" fill="#3b4261" textLength="468.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">....................................................</text>
+<text x="1071.0" y="400.6" fill="#7dcfff" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">andrewparkus</text>
+<text x="513.0" y="420.4" fill="#7aa2f7" textLength="81.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Instagram</text>
+<text x="594.0" y="420.4" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="612.0" y="420.4" fill="#3b4261" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">..................................................</text>
+<text x="1071.0" y="420.4" fill="#7dcfff" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">andrewparkus</text>
+<text x="504.0" y="460.0" fill="#e0af68" font-weight="700" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> GitHub Stats </text>
+<text x="630.0" y="460.0" fill="#3b4261" textLength="549.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">─────────────────────────────────────────────────────────────</text>
+<text x="513.0" y="479.8" fill="#7aa2f7" textLength="45.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Repos</text>
+<text x="558.0" y="479.8" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="576.0" y="479.8" fill="#3b4261" textLength="585.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.................................................................</text>
+<text x="1170.0" y="479.8" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">8</text>
+<text x="513.0" y="499.6" fill="#7aa2f7" textLength="63.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Commits</text>
+<text x="576.0" y="499.6" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="594.0" y="499.6" fill="#3b4261" textLength="549.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.............................................................</text>
+<text x="1152.0" y="499.6" fill="#ff9e64" textLength="27.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">252</text>
+<text x="513.0" y="519.4" fill="#7aa2f7" textLength="117.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Lines of Code</text>
+<text x="630.0" y="519.4" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text x="648.0" y="519.4" fill="#3b4261" textLength="207.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.......................</text>
+<text x="864.0" y="519.4" fill="#c0caf5" textLength="90.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">420,459  (</text>
+<text x="954.0" y="519.4" fill="#9ece6a" textLength="99.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1,420,543++</text>
+<text x="1053.0" y="519.4" fill="#c0caf5" textLength="18.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">, </text>
+<text x="1071.0" y="519.4" fill="#f7768e" textLength="99.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1,000,084--</text>
+<text x="1170.0" y="519.4" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">)</text>
+<text x="504.0" y="708.5" fill="#9ece6a" font-weight="700" textLength="99.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">andrew@park</text>
+<text x="612.0" y="708.5" fill="#7aa2f7" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">~</text>
+<text x="630.0" y="708.5" fill="#c0caf5" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%</text>
+<text x="657.0" y="708.5" fill="#565f89" textLength="9.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">█</text>
+</svg>
